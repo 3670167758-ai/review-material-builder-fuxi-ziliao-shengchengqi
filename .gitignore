@@ -11,6 +11,9 @@ __pycache__/
 Thumbs.db
 *.log
 *.tmp
+# local, user-supplied copyrighted course materials are never part of the public repo
+materials/
+
 # generated deliverables: the checked-in demo PDF is intentional
 output/*
 !output/.gitkeep

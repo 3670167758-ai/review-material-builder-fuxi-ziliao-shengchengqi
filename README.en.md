@@ -6,6 +6,18 @@
 
 > At v1.0.0 the rendering pipeline is tested on Windows 10/11 with Microsoft Edge. The full author guide is currently in Chinese: [README.md](README.md).
 
+## Easiest way to start: let an AI coding agent operate this repository
+
+You do not need to edit code or learn the command line first. Use an AI assistant that can **read and write files in a local folder and run commands** (for example DeepSeek Harness, Cursor Agent, Claude Code, or Codex). A chat-only assistant that cannot access your folder or run the renderer cannot produce the PDF for you.
+
+1. Download the repository ZIP and unzip it into a local folder.
+2. Create a `materials` folder in the repository root and put only materials you are authorised to use there (slides, PDFs, notes). You may also add `materials/exam-focus.md` with the topics and question types your teacher emphasised. **Keep copyrighted materials local; never commit them to the public repository.**
+3. Open the unzipped folder in your AI coding agent, allow it to read/write files and run commands, then paste the Chinese prompt from the section titled “最简单的用法：把仓库交给 AI，让它帮你做（推荐）” in [README.md](README.md), replacing the bracketed course information.
+
+The prompt tells the agent to inspect the example first, read your materials, and **wait for your confirmation of the outline before editing anything**. After you approve, it replaces the demo with your reviewed content, keeps the engine, runs `python tools/run.py`, and reports the PDF path plus facts that need your checking. If Python, dependencies, or Edge are missing, ask the agent to check and guide you. The agent can draft and run the pipeline, but it cannot guarantee factual accuracy or turn a lecture into an official exam scope.
+
+---
+
 ## What is in this repository?
 
 - A generic engine and template (**not tied to one subject**).
@@ -15,7 +27,7 @@
 
 ![Cover preview](docs/preview-cover.png)
 
-## Quick start (Windows PowerShell)
+## Developer quick start (optional manual route, Windows PowerShell)
 
 Prerequisites: Python 3.10+ (tested with 3.12.14), Microsoft Edge, and Chinese fonts SimSun / SimHei / KaiTi plus Times New Roman.
 

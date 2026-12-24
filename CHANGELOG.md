@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased — documentation
+
+### Changed
+
+- README 最前新增“把仓库交给 AI”的傻瓜式使用指南：三步准备、可直接复制的完整提示词、环境排错与资料版权提醒；普通读者不必先读开发者步骤。
+- 英文 README 同步 AI-first 入口；原手动运行章节明确标为可选的开发者路线。
+- `.gitignore` 忽略本地 `materials/`，降低把授权课件误提交到公开仓库的风险。
+- 更新变更记录中的公开发布状态。
+
 ## v1.0.0 — 2026-12-24
 
 ### Added
@@ -15,4 +24,4 @@
 
 - 已在 Windows 11、Python 3.12.14、Microsoft Edge 环境下完成端到端验证。
 - 依赖版本参考：python-docx 1.2.0、playwright 1.66.1、pypdf 7.4.2、reportlab 5.1.3。
-- 首次公开发布；未创建或推送任何远程仓库。
+- 首次公开发布到 GitHub 公开仓库；之后仅补充文档和 CI 验证，不改变排版引擎或示例内容。

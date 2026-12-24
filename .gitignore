@@ -1,0 +1,17 @@
+# build cache (keep the placeholder)
+build/*
+!build/.gitkeep
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+# generated deliverables: the checked-in demo PDF is intentional
+output/*
+!output/.gitkeep
+!output/minimal-course-review.pdf
